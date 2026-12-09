@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:38:08-03:00",
+  "generated_at": "2026-12-09T13:16:52.476Z",
   "workbook_sha256": "0a8891f64c525ce69fa5122cffc2b6dc0351ad2f0e7a64d079872783c08fabbe",
   "map": [
     {
@@ -627,7 +627,7 @@
       "url": "https://www.unicef.org/argentina/informes/unicef-oei-sistema-integral-de-informacion-digital-educativa-sinide",
       "cover": "pdf/sinIDE.png",
       "status": "publicado",
-      "order": 4
+      "order": 5
     },
     {
       "id": "publicacion-02",
@@ -641,7 +641,7 @@
       "url": "https://oei.int/oficinas/argentina/publicaciones/documento-hacia-el-fortalecimiento-de-un-sistema-nacional-de-informacion-educativa-en-clave-nominalizada/",
       "cover": "pdf/normativos.png",
       "status": "publicado",
-      "order": 5
+      "order": 6
     },
     {
       "id": "publicacion-03",
@@ -655,7 +655,7 @@
       "url": "https://www.cippec.org/publicacion/metodologia-para-el-desarrollo-de-un-sat-provincial-y-la-planificacion-de-su-implementacion/",
       "cover": "pdf/dt-228.png",
       "status": "publicado",
-      "order": 6
+      "order": 7
     },
     {
       "id": "publicacion-04",
@@ -669,7 +669,7 @@
       "url": "https://publications.iadb.org/es/los-sistemas-de-informacion-y-gestion-educativa-siged-de-america-latina-y-el-caribe-la-ruta-hacia",
       "cover": "pdf/estudiobid.png",
       "status": "publicado",
-      "order": 7
+      "order": 8
     },
     {
       "id": "publicacion-05",
@@ -683,7 +683,7 @@
       "url": "pdf/GT01_02_Montes_Fuentes GT Estadísticas V Coloquio.pdf",
       "cover": "pdf/gt01.png",
       "status": "publicado",
-      "order": 8
+      "order": 9
     },
     {
       "id": "publicacion-06",
@@ -697,7 +697,7 @@
       "url": "pdf/GT01_03_ALVAREZ TORANZOS GT usos de la información SAIE 2024.pdf",
       "cover": "pdf/gt01_3.png",
       "status": "publicado",
-      "order": 9
+      "order": 10
     },
     {
       "id": "publicacion-07",
@@ -711,7 +711,7 @@
       "url": "https://www.buenosaires.iiep.unesco.org/es/publicaciones/uso-de-los-sistemas-de-informacion-en-el-planeamiento-y-gestion-de-politicas",
       "cover": "pdf/usosDaniel.jpg",
       "status": "publicado",
-      "order": 10
+      "order": 11
     },
     {
       "id": "publicacion-08",
@@ -725,7 +725,7 @@
       "url": "https://unesdoc.unesco.org/ark:/48223/pf0000385439",
       "cover": "pdf/usosNancyMontes.jpeg",
       "status": "publicado",
-      "order": 11
+      "order": 12
     },
     {
       "id": "publicacion-09",
@@ -739,7 +739,7 @@
       "url": "https://unesdoc.unesco.org/ark:/48223/pf0000389743_spa",
       "cover": "pdf/policibrief.png",
       "status": "publicado",
-      "order": 12
+      "order": 13
     },
     {
       "id": "publicacion-10",
@@ -753,7 +753,7 @@
       "url": "https://www.cippec.org/wp-content/uploads/2024/05/EDU-Sistemas-de-proteccion-de-trayectorias-educativas-en-Argentina.pdf",
       "cover": "pdf/sistemasproteccion.png",
       "status": "publicado",
-      "order": 13
+      "order": 14
     },
     {
       "id": "publicacion-11",
@@ -767,7 +767,7 @@
       "url": "https://publications.iadb.org/es/camino-hacia-la-inclusion-educativa-4-pasos-para-la-construccion-de-sistemas-de-proteccion-de",
       "cover": "pdf/paso1.png",
       "status": "publicado",
-      "order": 14
+      "order": 15
     },
     {
       "id": "publicacion-12",
@@ -781,7 +781,7 @@
       "url": "https://publications.iadb.org/es/publications/spanish/viewer/Camino-hacia-la-inclusion-educativa-4-pasos-para-la-construccion-de-sistemas-de-proteccion-de-trayectorias-Paso-2-como-disenar-sistemas-de-alerta-temprana.pdf",
       "cover": "pdf/paso2.png",
       "status": "publicado",
-      "order": 15
+      "order": 16
     },
     {
       "id": "publicacion-13",
@@ -795,7 +795,7 @@
       "url": "https://publications.iadb.org/es/camino-hacia-la-inclusion-educativa-paso-3-intervenciones-oportunas-para-proteger-las-trayectorias",
       "cover": "pdf/paso3.png",
       "status": "publicado",
-      "order": 16
+      "order": 17
     },
     {
       "id": "publicacion-14",
@@ -809,7 +809,7 @@
       "url": "pdf/Camino-hacia-la-inclusion-educativa-4.pdf",
       "cover": "pdf/paso4.png",
       "status": "publicado",
-      "order": 17
+      "order": 18
     },
     {
       "id": "mesa-01",
@@ -976,7 +976,7 @@
       "url": "media/publicacion-asistencia-2026.pdf",
       "cover": "media/publicacion-asistencia-2026.jpg",
       "status": "publicado",
-      "order": 2,
+      "order": 3,
       "updated_at": "2026-12-08T09:23:44-03:00"
     },
     {
@@ -995,6 +995,21 @@
       "updated_at": "2026-12-08T09:23:45-03:00"
     },
     {
+      "id": "publicacion-oei-spt",
+      "title": "Alertas tempranas para la protección de trayectorias educativas. Desarrollos realizados en Córdoba y La Pampa",
+      "author": "",
+      "institution": "OEI",
+      "year": "",
+      "summary": "",
+      "topic": "Protección de trayectorias educativas",
+      "section": "publicaciones",
+      "url": "media/publicacion-oei-spt.pdf",
+      "cover": "media/publicacion-oei-spt.jpg",
+      "status": "publicado",
+      "order": 2,
+      "updated_at": "2026-12-09T13:16:52.476Z"
+    },
+    {
       "id": "publicacion-interoperabilidad-2026",
       "title": "Marco conceptual para la interoperabilidad en los sistemas de información educativa en América Latina y el Caribe: fundamentos, estrategias y condiciones habilitantes",
       "author": "Javier Eusebio; Marcelo Pérez Alfaro; Tamara Vinacur",
@@ -1006,7 +1021,7 @@
       "url": "media/publicacion-interoperabilidad-2026.pdf",
       "cover": "media/publicacion-interoperabilidad-2026.jpg",
       "status": "publicado",
-      "order": 3,
+      "order": 4,
       "updated_at": "2026-12-08T09:23:45-03:00"
     },
     {
