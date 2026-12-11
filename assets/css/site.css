@@ -26,3 +26,4 @@ nav{scrollbar-width:none}nav::-webkit-scrollbar{display:none}
   .biie-layout { grid-template-columns: 1fr; gap: 12px; }
   .biie-layout img { width: 80px; }
 }
+.biie-actions { display: flex; flex-wrap: wrap; gap: 8px; }
