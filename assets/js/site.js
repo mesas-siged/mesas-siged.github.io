@@ -49,3 +49,7 @@ if(photosTrack){
 }
 if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting){document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+entry.target.id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});}}},{rootMargin:'-15% 0px -55% 0px',threshold:0});document.querySelectorAll('main>section[id]').forEach(s=>observer.observe(s));}
 })();
+const biieAnnouncement = document.querySelector('#biie-announcement');
+if (biieAnnouncement && Date.now() < Date.parse('2027-01-11T00:00:00-03:00')) {
+  biieAnnouncement.showModal();
+}

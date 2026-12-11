@@ -8,3 +8,21 @@
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.doc-card:hover,.doc-card:focus-within,.button:hover{transform:none}}
 #argentina-map{width:100%;height:100%;display:flex;justify-content:center;align-items:center}
 nav{scrollbar-width:none}nav::-webkit-scrollbar{display:none}
+#biie-announcement {
+  width: min(600px, 92vw);
+  padding: clamp(20px, 4vw, 36px);
+  border: 0;
+  border-radius: var(--radius);
+  color: var(--ink);
+}
+#biie-announcement::backdrop { background: rgb(20 41 32 / 65%); }
+.biie-layout { display: grid; grid-template-columns: 30% 1fr; align-items: center; gap: 24px; }
+.biie-layout img { width: 100%; }
+.biie-layout h2 { margin: 0; font-size: 2rem; }
+.biie-layout .eyebrow { margin-right: 20px; }
+.biie-authors { color: var(--muted); font-size: .9rem; }
+.biie-layout button { position: absolute; top: 6px; right: 6px; width: 40px; height: 40px; border: 0; border-radius: 50%; background: var(--soft); color: var(--ink); font-size: 24px; }
+@media (max-width: 480px) {
+  .biie-layout { grid-template-columns: 1fr; gap: 12px; }
+  .biie-layout img { width: 80px; }
+}
