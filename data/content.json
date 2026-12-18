@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T13:16:52.476Z",
+  "generated_at": "2026-12-18T08:48:49-03:00",
   "workbook_sha256": "0a8891f64c525ce69fa5122cffc2b6dc0351ad2f0e7a64d079872783c08fabbe",
   "map": [
     {
@@ -1023,6 +1023,40 @@
       "status": "publicado",
       "order": 4,
       "updated_at": "2026-12-08T09:23:45-03:00"
+    },
+    {
+      "id": "mesa-14",
+      "title": "Decimocuarta mesa",
+      "date": "11 dic 2026",
+      "year": 2026,
+      "order": 14,
+      "summary": "De los registros educativos a las decisiones de planeamiento. Presentación del BIIE-SIGED y del MIPED.\nSede: BID",
+      "author": "",
+      "institution": "",
+      "topic": "Mesas de diálogo",
+      "section": "mesas",
+      "url": "media/mesa-14.pdf",
+      "cover": "",
+      "status": "publicado",
+      "updated_at": "2026-12-18T08:48:49-03:00"
+    },
+    {
+      "id": "mesa-13",
+      "title": "Decimotercera mesa",
+      "date": "2 oct 2026",
+      "year": 2026,
+      "order": 13,
+      "summary": "Balance y prospectiva sobre la agenda de los SIGED en Argentina.\nSede: Facultad de Humanidades, Universidad Nacional de Mar del Plata",
+      "author": "",
+      "institution": "",
+      "topic": "Mesas de diálogo",
+      "section": "mesas",
+      "url": "media/mesa-13-agenda.pdf",
+      "cover": "",
+      "status": "publicado",
+      "updated_at": "2026-12-18T08:48:49-03:00",
+      "link_label": "Consultar agenda",
+      "document_kind": "agenda"
     },
     {
       "id": "mesa-12",

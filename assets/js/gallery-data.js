@@ -1,5 +1,17 @@
 window.SIGED_GALLERY = [
   {
+    "src": "assets/photos/mesa-14.jpg",
+    "alt": "Decimocuarta mesa de diálogo SIGED en el BID",
+    "width": 960,
+    "height": 1280
+  },
+  {
+    "src": "assets/photos/mesa-14a.jpg",
+    "alt": "Decimocuarta mesa de diálogo SIGED en el BID",
+    "width": 1600,
+    "height": 900
+  },
+  {
     "src": "assets/photos/encuentro-01.jpg",
     "alt": "Intervención en una mesa de diálogo",
     "width": 1200,
